@@ -1,7 +1,7 @@
-- 🔭 I’m currently working on: Researching and backtesting systematic strategies in fixed income and equity markets
-- 🌱 I’m currently learning: Statistical modeling, portfolio analytics, and Python workflows for trading strategy development
-- 👯 I’m looking to collaborate on: Research projects involving data-driven market strategies, macro-modeling, or signal-based backtesting
-- 🤔 I’m focused on: Deepening market understanding and structuring trading ideas using quant tools
-- 💬 Ask me about: Fixed income and equity strategies, signal design, risk scaling, and building clean backtest frameworks
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/aditya3005)
-- ⚡ Fun fact: My trades used to be gut-feel — now they wait for a signal, backtest approval, and maybe a coffee.
+- I’m currently working on: Researching and backtesting systematic strategies in fixed income and equity markets
+- I’m currently learning: Statistical modeling, portfolio analytics, and Python workflows for trading strategy development
+- I’m looking to collaborate on: Research projects involving data-driven market strategies, macro-modeling, or signal-based backtesting
+- I’m focused on: Deepening market understanding and structuring trading ideas using quant tools
+- Ask me about: Fixed income and equity strategies, signal design, risk scaling, and building clean backtest frameworks
+- How to reach me: [LinkedIn](https://www.linkedin.com/in/aditya3005)
+- Fun fact: My trades used to be gut-feel — now they wait for a signal, backtest approval, and maybe a coffee.
